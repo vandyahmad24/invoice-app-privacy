@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Invoice App</title>
+    <title>Kebijakan Privasi - Invoiceku</title>
     <style>
         * {
             margin: 0;
@@ -142,160 +142,107 @@
 <body>
     <div class="container">
         <header>
-            <h1>Privacy Policy</h1>
-            <p>Invoice App by Arrazy Inovasi</p>
+            <h1>Kebijakan Privasi</h1>
+            <p>Invoiceku: Buat Invoice &amp; Nota oleh Arrazy Inovasi Teknologi</p>
         </header>
 
         <div class="content">
-            <p><strong>Terakhir diperbarui:</strong> 14 Mei 2026</p>
+            <p><strong>Terakhir diperbarui:</strong> 4 Desember 2026</p>
 
             <div class="highlight">
-                <p><strong>Ringkasan Singkat:</strong> Invoice App adalah aplikasi 100% offline yang tidak mengumpulkan, menyimpan, atau mengirim data pribadi Anda ke server manapun. Semua data Anda tersimpan hanya di perangkat Anda.</p>
+                <p><strong>Ringkasan Singkat:</strong> Data invoice Anda (pelanggan, item, nominal, logo, tanda tangan) tersimpan di perangkat Anda dan tidak dikirim ke server kami. Invoiceku memakai Firebase Analytics dan Firebase Crashlytics (Google) untuk statistik penggunaan fitur dan laporan crash, tanpa isi invoice. Pembelian Invoiceku Pro diproses oleh Google Play. Backup ke Google Drive bersifat opsional dan disimpan di Google Drive milik Anda sendiri.</p>
             </div>
 
             <h2>1. Pendahuluan</h2>
-            <p>Selamat datang di Invoice App. Kami menghargai privasi Anda dan berkomitmen untuk melindungi data pribadi Anda. Kebijakan privasi ini menjelaskan bagaimana kami menangani informasi Anda saat menggunakan aplikasi Invoice App.</p>
+            <p>Kebijakan privasi ini menjelaskan bagaimana aplikasi Invoiceku: Buat Invoice &amp; Nota ("Invoiceku") dari Arrazy Inovasi Teknologi menangani informasi Anda. Invoiceku tidak menampilkan iklan.</p>
 
-            <h2>2. Informasi yang Kami Kumpulkan</h2>
-            <p><strong>Invoice App TIDAK mengumpulkan data pribadi Anda.</strong></p>
-
-            <p>Aplikasi ini dirancang untuk bekerja sepenuhnya offline. Semua data yang Anda masukkan ke dalam aplikasi, termasuk:</p>
+            <h2>2. Data yang Tersimpan Hanya di Perangkat Anda</h2>
+            <p>Data yang Anda masukkan ke aplikasi disimpan secara lokal di perangkat dan <strong>tidak pernah dikirim ke server kami</strong>:</p>
             <ul>
-                <li>Informasi invoice (nomor, tanggal, jumlah)</li>
-                <li>Informasi kontak (pengirim dan penerima)</li>
-                <li>Detail item invoice</li>
+                <li>Informasi invoice dan kuitansi (nomor, tanggal, item, jumlah, status pembayaran)</li>
+                <li>Informasi kontak pengirim dan penerima</li>
                 <li>Logo dan tanda tangan</li>
-                <li>Catatan dan syarat pembayaran</li>
+                <li>Catatan, syarat pembayaran, dan pengaturan aplikasi</li>
             </ul>
-            <p>...disimpan <strong>hanya di perangkat Anda</strong> dan tidak pernah dikirim ke server kami atau pihak ketiga manapun.</p>
+            <p>Data ini hanya keluar dari perangkat bila Anda sendiri yang membagikannya (lihat bagian 5 dan 6).</p>
 
-            <h2>3. Bagaimana Kami Menggunakan Informasi Anda</h2>
-            <p>Karena kami tidak mengumpulkan data Anda, kami tidak menggunakan informasi pribadi Anda untuk tujuan apapun. Data yang Anda masukkan digunakan hanya untuk:</p>
+            <h2>3. Data yang Dikumpulkan Secara Otomatis</h2>
+            <h3>Firebase Analytics (Google)</h3>
+            <p>Untuk memahami fitur mana yang dipakai dan memperbaiki aplikasi, kami mengumpulkan:</p>
             <ul>
-                <li>Membuat dan mengelola invoice Anda</li>
-                <li>Menghasilkan file PDF invoice</li>
-                <li>Menyimpan riwayat invoice di perangkat Anda</li>
+                <li>Aktivitas penggunaan fitur, misalnya invoice dibuat, PDF disimpan atau dibagikan, template dipilih, halaman Pro dibuka, backup dibuat</li>
+                <li>Informasi perangkat dan aplikasi, misalnya model perangkat, versi sistem operasi, versi aplikasi, bahasa, dan perkiraan negara</li>
+                <li>ID instance aplikasi Firebase dan ID iklan Android (Advertising ID), sesuai pengaturan perangkat Anda</li>
             </ul>
+            <p><strong>Kami tidak pernah mengirim</strong> nama atau kontak pelanggan, isi invoice, maupun nominal tagihan ke Firebase Analytics. Data ini tidak dipakai untuk iklan.</p>
 
-            <h2>4. Penyimpanan Data</h2>
-            <p>Semua data disimpan secara lokal di perangkat Anda menggunakan:</p>
+            <h3>Firebase Crashlytics (Google)</h3>
+            <p>Jika aplikasi mengalami crash, laporan crash dikirim ke Firebase Crashlytics: jejak error (stack trace), model perangkat, versi sistem operasi, versi aplikasi, dan ID instalasi Crashlytics. Data ini dipakai untuk menemukan dan memperbaiki bug.</p>
+
+            <h2>4. Pembelian dalam Aplikasi (Invoiceku Pro)</h2>
+            <p>Pembayaran Invoiceku Pro diproses sepenuhnya oleh Google Play. Kami <strong>tidak menerima</strong> data kartu atau metode pembayaran Anda. Aplikasi hanya menerima status pembelian dari Google Play (ID produk dan token pembelian) untuk mengaktifkan fitur Pro, dan menyimpannya di perangkat.</p>
+
+            <h2>5. Backup Google Drive (Opsional)</h2>
+            <p>Jika Anda menyalakan backup Google Drive, Invoiceku meminta izin akses dengan cakupan <code>drive.file</code>. Dengan izin ini aplikasi <strong>hanya dapat melihat dan mengubah file yang dibuatnya sendiri</strong> (file <code>invoiceku-backup.json</code>), bukan file lain di Drive Anda.</p>
             <ul>
-                <li><strong>SharedPreferences</strong> untuk data invoice dan pengaturan</li>
-                <li><strong>File System</strong> untuk file PDF, logo, dan tanda tangan</li>
+                <li>File backup berisi data invoice, pengaturan, logo, dan tanda tangan Anda, dan disimpan di Google Drive akun Anda sendiri.</li>
+                <li>Data dikirim langsung dari perangkat ke Google Drive melalui koneksi terenkripsi (HTTPS). Kami tidak memiliki akses ke file tersebut.</li>
+                <li>Anda dapat mencabut akses kapan saja di <a href="https://myaccount.google.com/permissions" target="_blank">myaccount.google.com/permissions</a> dan menghapus file backup dari Google Drive.</li>
             </ul>
+            <p>Penggunaan dan pemindahan informasi yang diterima Invoiceku dari Google API ke aplikasi lain mematuhi <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank">Google API Services User Data Policy</a>, termasuk persyaratan Limited Use.</p>
 
-            <p>Data Anda tetap berada di perangkat Anda dan tidak pernah disinkronkan ke cloud atau server eksternal.</p>
-
-            <h2>5. Berbagi Data</h2>
-            <p>Invoice App tidak membagikan data Anda dengan pihak ketiga. Satu-satunya cara data Anda dapat dibagikan adalah jika <strong>Anda secara manual</strong> membagikan file PDF invoice melalui:</p>
+            <h2>6. Berbagi Data</h2>
+            <p>Kami <strong>tidak menjual</strong> data Anda. Data hanya dibagikan dalam kondisi berikut:</p>
             <ul>
-                <li>Fitur share sistem (WhatsApp, Email, dll)</li>
-                <li>Menyimpan PDF ke penyimpanan perangkat</li>
+                <li><strong>Oleh Anda sendiri:</strong> saat membagikan PDF invoice, pengingat WhatsApp, atau file backup melalui fitur share (WhatsApp, Email, dll). Kami tidak memiliki akses atau kontrol atas data yang Anda bagikan.</li>
+                <li><strong>Penyedia layanan Google:</strong> Firebase Analytics, Firebase Crashlytics, Google Play, dan Google Drive memproses data sebagaimana dijelaskan di atas, sesuai <a href="https://policies.google.com/privacy" target="_blank">Kebijakan Privasi Google</a>.</li>
             </ul>
 
-            <p>Kami tidak memiliki akses atau kontrol terhadap data yang Anda bagikan secara manual.</p>
-
-            <h2>6. Keamanan Data</h2>
-            <p>Keamanan data Anda adalah prioritas kami. Karena aplikasi ini bekerja offline:</p>
+            <h2>7. Keamanan dan Retensi Data</h2>
             <ul>
-                <li>Tidak ada transmisi data melalui internet</li>
-                <li>Tidak ada risiko kebocoran data dari server</li>
-                <li>Data Anda dilindungi oleh keamanan perangkat Anda (PIN, biometrik, enkripsi perangkat)</li>
+                <li>Semua pengiriman data ke layanan Google memakai koneksi terenkripsi (HTTPS).</li>
+                <li>Data invoice di perangkat dilindungi oleh keamanan perangkat Anda (PIN, biometrik, enkripsi perangkat).</li>
+                <li>Data analytics dan laporan crash disimpan oleh Google sesuai periode retensi standar layanan Firebase.</li>
             </ul>
 
-            <p><strong>Rekomendasi:</strong> Pastikan perangkat Anda terlindungi dengan PIN/password dan aktifkan enkripsi perangkat untuk keamanan maksimal.</p>
-
-            <h2>7. Hak Anda</h2>
-            <p>Karena semua data tersimpan di perangkat Anda, Anda memiliki kontrol penuh:</p>
+            <h2>8. Hak Anda dan Penghapusan Data</h2>
             <ul>
-                <li><strong>Akses:</strong> Anda dapat mengakses semua data Anda kapan saja melalui aplikasi</li>
-                <li><strong>Edit:</strong> Anda dapat mengedit atau mengubah data kapan saja</li>
-                <li><strong>Hapus:</strong> Anda dapat menghapus invoice atau data lainnya kapan saja</li>
-                <li><strong>Export:</strong> Anda dapat mengekspor invoice sebagai PDF</li>
-                <li><strong>Hapus Semua:</strong> Anda dapat menghapus aplikasi untuk menghapus semua data</li>
+                <li><strong>Akses dan ubah:</strong> semua data invoice dapat dilihat dan diubah kapan saja di aplikasi.</li>
+                <li><strong>Hapus:</strong> hapus invoice satu per satu di aplikasi, atau hapus semua data lewat Settings &gt; Apps &gt; Invoiceku &gt; Clear Data, atau uninstall aplikasi.</li>
+                <li><strong>Backup Drive:</strong> cabut akses dan hapus file backup seperti dijelaskan di bagian 5.</li>
+                <li><strong>ID iklan:</strong> reset atau hapus Advertising ID di pengaturan Google/Privasi perangkat Android Anda.</li>
+                <li><strong>Data analytics:</strong> hubungi kami melalui email di bawah untuk meminta penghapusan data analytics yang terkait dengan perangkat Anda.</li>
             </ul>
 
-            <h2>8. Data Anak-Anak</h2>
-            <p>Invoice App tidak dirancang untuk digunakan oleh anak-anak di bawah usia 13 tahun. Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak. Karena aplikasi ini tidak mengumpulkan data apapun, tidak ada risiko pengumpulan data anak-anak.</p>
-
-            <h2>9. Izin Aplikasi</h2>
-            <p>Invoice App meminta izin berikut untuk fungsi aplikasi:</p>
-
-            <h3>Android</h3>
+            <h2>9. Izin Aplikasi (Android)</h2>
             <ul>
-                <li><strong>WRITE_EXTERNAL_STORAGE / READ_EXTERNAL_STORAGE:</strong> Untuk menyimpan dan membaca file PDF invoice, logo, dan tanda tangan di perangkat Anda</li>
-                <li><strong>CAMERA:</strong> (Opsional) Untuk mengambil foto logo atau tanda tangan</li>
-                <li><strong>INTERNET:</strong> Tidak digunakan untuk mengirim data, hanya untuk update aplikasi dari Play Store</li>
+                <li><strong>INTERNET dan ACCESS_NETWORK_STATE:</strong> untuk Firebase Analytics, Crashlytics, Google Play Billing, dan backup Google Drive</li>
+                <li><strong>BILLING:</strong> untuk pembelian Invoiceku Pro melalui Google Play</li>
+                <li><strong>AD_ID:</strong> dipakai oleh Firebase Analytics untuk statistik penggunaan, bukan untuk iklan</li>
             </ul>
+            <p>Logo dan tanda tangan dipilih lewat pemilih foto sistem, sehingga aplikasi tidak memerlukan akses ke seluruh galeri Anda.</p>
 
-            <h3>iOS</h3>
-            <ul>
-                <li><strong>Photo Library:</strong> Untuk memilih logo atau tanda tangan dari galeri</li>
-                <li><strong>Camera:</strong> (Opsional) Untuk mengambil foto logo atau tanda tangan</li>
-            </ul>
-
-            <p>Semua izin ini digunakan hanya untuk fungsi lokal aplikasi dan tidak untuk mengirim data ke server.</p>
-
-            <h2>10. Analytics dan Tracking</h2>
-            <p><strong>Invoice App TIDAK menggunakan:</strong></p>
-            <ul>
-                <li>Google Analytics</li>
-                <li>Firebase Analytics</li>
-                <li>Crash reporting tools</li>
-                <li>Advertising SDKs</li>
-                <li>Tracking pixels</li>
-                <li>Cookies</li>
-            </ul>
-
-            <p>Aplikasi ini 100% bebas dari tracking dan analytics.</p>
+            <h2>10. Data Anak-Anak</h2>
+            <p>Invoiceku ditujukan untuk pelaku usaha dan tidak dirancang untuk anak-anak di bawah usia 13 tahun. Kami tidak secara sengaja mengumpulkan informasi pribadi dari anak-anak.</p>
 
             <h2>11. Perubahan pada Kebijakan Privasi</h2>
-            <p>Kami dapat memperbarui kebijakan privasi ini dari waktu ke waktu. Jika ada perubahan material, kami akan memberitahu Anda melalui:</p>
-            <ul>
-                <li>Update di halaman ini (dengan tanggal "Terakhir diperbarui")</li>
-                <li>Notifikasi di aplikasi (jika diperlukan)</li>
-            </ul>
+            <p>Kami dapat memperbarui kebijakan privasi ini dari waktu ke waktu. Perubahan akan ditampilkan di halaman ini dengan tanggal "Terakhir diperbarui" yang baru.</p>
 
-            <p>Kami mendorong Anda untuk meninjau kebijakan privasi ini secara berkala.</p>
-
-            <h2>12. Backup dan Restore</h2>
-            <p>Jika Anda menggunakan fitur backup sistem (Android Backup, iCloud):</p>
-            <ul>
-                <li>Data aplikasi mungkin di-backup ke cloud Google/Apple</li>
-                <li>Ini dikelola oleh sistem operasi, bukan oleh aplikasi kami</li>
-                <li>Anda dapat menonaktifkan backup aplikasi di pengaturan perangkat</li>
-            </ul>
-
-            <h2>13. Penghapusan Data</h2>
-            <p>Untuk menghapus semua data Anda:</p>
-            <ol>
-                <li><strong>Hapus invoice individual:</strong> Gunakan fitur delete di aplikasi</li>
-                <li><strong>Hapus semua data:</strong> Uninstall aplikasi dari perangkat Anda</li>
-                <li><strong>Clear cache:</strong> Buka Settings > Apps > Invoice App > Clear Data</li>
-            </ol>
-
-            <p>Setelah data dihapus, data tidak dapat dipulihkan kecuali Anda memiliki backup manual.</p>
-
-            <h2>14. Kontak Kami</h2>
-            <p>Jika Anda memiliki pertanyaan tentang kebijakan privasi ini atau praktik privasi kami, silakan hubungi kami:</p>
-
+            <h2>12. Kontak Kami</h2>
+            <p>Jika Anda memiliki pertanyaan tentang kebijakan privasi ini, silakan hubungi kami:</p>
             <p>
-                <strong>Arrazy Inovasi</strong><br>
+                <strong>Arrazy Inovasi Teknologi</strong><br>
                 Email: <a href="mailto:arrazyinovasi@gmail.com">arrazyinovasi@gmail.com</a><br>
                 Website: <a href="https://vandyahmad24.github.io/invoice-app-privacy/" target="_blank">https://vandyahmad24.github.io/invoice-app-privacy/</a>
             </p>
 
-            <h2>15. Yurisdiksi</h2>
+            <h2>13. Yurisdiksi</h2>
             <p>Kebijakan privasi ini diatur oleh dan ditafsirkan sesuai dengan hukum Republik Indonesia.</p>
-
-            <div class="highlight">
-                <p><strong>Komitmen Kami:</strong> Kami berkomitmen untuk menjaga privasi Anda. Invoice App dirancang dengan prinsip "privacy by design" - tidak ada data yang dikumpulkan karena tidak ada data yang dikirim ke server. Data Anda adalah milik Anda, dan tetap berada di perangkat Anda.</p>
-            </div>
         </div>
 
         <footer>
-            <p>&copy; 2026 Arrazy Inovasi. All rights reserved.</p>
-            <p>Invoice App - Kelola Invoice Bisnis Anda</p>
+            <p>&copy; 2026 Arrazy Inovasi Teknologi. All rights reserved.</p>
+            <p>Invoiceku - Kelola Invoice Bisnis Anda</p>
         </footer>
     </div>
 </body>
